@@ -22,6 +22,7 @@ I'm especially interested in systems that combine infrastructure, automation, an
 
 | Project | Overview | Tech Skills |
 |---|---|---|
+| [GEM e2: Autonomous Driving & Perception](https://github.com/jjhwxng/gem-e2-autonomous-driving-perception) | Built and integrated a low-speed autonomy stack for lane following, stop-sign response, and pedestrian yielding. Validated with ROS bag replay, Gazebo, and GEM e2 track tests. | Python, ROS 2, OpenCV, YOLOv8, GNSS/INS, Pure Pursuit, PID, PACMod, Gazebo |
 | [CloudTriage ML Platform](https://github.com/jjhwxng/cloudtriage-ml-platform) | Local incident triage with adaptive model routing and human review; raised security recall from 75.0% to 91.7% with no added false alarms on a synthetic holdout | Python, FastAPI, scikit-learn, MiniLM, ONNX Runtime, Docker, SQLite |
 | [Let's Lock In](https://github.com/jjhwxng/lets-lock-in) | Full-stack database-backed scheduling app for student productivity | Node.js, Express, EJS, MySQL, Google Cloud SQL |
 | [WinnieWheels](https://github.com/jjhwxng/winniewheels) | Smart autonomous delivery robot dashboard with camera, GPS, serial communication, and obstacle avoidance | React, Node.js, Arduino, Raspberry Pi, Python, C++ |
