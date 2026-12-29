@@ -1,6 +1,6 @@
 # Hi, I'm Jeonghyeon (Jenny) Hwang 👋
 
-**Computer Engineering student at UIUC | Cloud Intern | Software, Cloud, and Hardware/Software Integration**
+**Computer Engineering student at UIUC | AI Intern | Software, Cloud, and Hardware/Software Integration**
 
 I'm a Computer Engineering student at the University of Illinois Urbana-Champaign interested in cloud infrastructure, AI-enabled systems, full-stack development, and hardware/software integration. I enjoy building projects that connect software with real systems, from database-backed web apps to robotics dashboards and FPGA games.
 
