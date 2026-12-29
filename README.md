@@ -22,6 +22,7 @@ I'm especially interested in systems that combine infrastructure, automation, an
 
 | Project | Overview | Tech Skills |
 |---|---|---|
+| [CloudTriage ML Platform](https://github.com/jjhwxng/cloudtriage-ml-platform) | Local incident triage with adaptive model routing and human review; raised security recall from 75.0% to 91.7% with no added false alarms on a synthetic holdout | Python, FastAPI, scikit-learn, MiniLM, ONNX Runtime, Docker, SQLite |
 | [Let's Lock In](https://github.com/jjhwxng/lets-lock-in) | Full-stack database-backed scheduling app for student productivity | Node.js, Express, EJS, MySQL, Google Cloud SQL |
 | [WinnieWheels](https://github.com/jjhwxng/winniewheels) | Smart autonomous delivery robot dashboard with camera, GPS, serial communication, and obstacle avoidance | React, Node.js, Arduino, Raspberry Pi, Python, C++ |
 | [Hexapod Robot](https://github.com/jjhwxng/hexapod-robot) | Mobile BLE control app and build assets for a hexapod robotics demo | Flutter, Dart, BLE, 3D printing assets |
@@ -29,9 +30,10 @@ I'm especially interested in systems that combine infrastructure, automation, an
 
 ## Technical Focus
 
-**Cloud & Infrastructure:** GCP, Azure, Kubernetes, Terraform, FluxCD, Dynatrace  
-**Software:** C++, C, Python, JavaScript, Java, HTML/CSS  
-**Full-Stack:** React, Node.js, Express, EJS, MySQL, REST APIs  
+**Cloud & Infrastructure:** GCP, Azure, Docker, Kubernetes, Terraform, FluxCD, Dynatrace  
+**Applied ML:** scikit-learn, TF-IDF, logistic regression, MiniLM embeddings, ONNX Runtime, model evaluation  
+**Software:** Python, C++, C, JavaScript, Java, HTML/CSS, pytest  
+**Full-Stack & Data:** FastAPI, React, Node.js, Express, EJS, MySQL, SQLite, REST APIs  
 **Hardware & Systems:** SystemVerilog, RISC-V, Arduino, Raspberry Pi, FPGA, Linux  
 
 ## What I Care About
